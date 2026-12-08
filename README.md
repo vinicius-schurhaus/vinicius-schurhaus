@@ -13,13 +13,27 @@ Sou desenvolvedor Full Stack com foco no ecossistema TypeScript. Gosto de transf
 ### ⚙️ Linguagens e ferramentas
 
 <p>
-  <img align="left" src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.18.0/icons/html5/html5-original.svg" width="28" alt="HTML" title="HTML">
-  <img align="left" src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.18.0/icons/css3/css3-original.svg" width="28" alt="CSS" title="CSS">
-  <img align="left" src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.18.0/icons/javascript/javascript-original.svg" width="28" alt="JavaScript" title="JavaScript">
-  <img align="left" src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.18.0/icons/typescript/typescript-original.svg" width="28" alt="TypeScript" title="TypeScript">
-  <img align="left" src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.18.0/icons/react/react-original.svg" width="28" alt="React" title="React">
-  <img align="left" src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.18.0/icons/nextjs/nextjs-original.svg" width="28" alt="Next.js" title="Next.js">
-  <img align="left" src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.18.0/icons/tailwindcss/tailwindcss-original.svg" width="28" alt="Tailwind CSS" title="Tailwind CSS">
+  <picture>
+    <img align="left" src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.18.0/icons/html5/html5-original.svg" width="28" alt="HTML" title="HTML">
+  </picture>
+  <picture>
+    <img align="left" src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.18.0/icons/css3/css3-original.svg" width="28" alt="CSS" title="CSS">
+  </picture>
+  <picture>
+    <img align="left" src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.18.0/icons/javascript/javascript-original.svg" width="28" alt="JavaScript" title="JavaScript">
+  </picture>
+  <picture>
+    <img align="left" src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.18.0/icons/typescript/typescript-original.svg" width="28" alt="TypeScript" title="TypeScript">
+  </picture>
+  <picture>
+    <img align="left" src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.18.0/icons/react/react-original.svg" width="28" alt="React" title="React">
+  </picture>
+  <picture>
+    <img align="left" src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.18.0/icons/nextjs/nextjs-original.svg" width="28" alt="Next.js" title="Next.js">
+  </picture>
+  <picture>
+    <img align="left" src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.18.0/icons/tailwindcss/tailwindcss-original.svg" width="28" alt="Tailwind CSS" title="Tailwind CSS">
+  </picture>
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/icons/astro-dark.svg">
     <img align="left" src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.18.0/icons/astro/astro-original.svg" width="28" alt="Astro" title="Astro">
@@ -28,13 +42,21 @@ Sou desenvolvedor Full Stack com foco no ecossistema TypeScript. Gosto de transf
     <source media="(prefers-color-scheme: dark)" srcset="./assets/icons/express-dark.svg">
     <img align="left" src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.18.0/icons/express/express-original.svg" width="28" alt="Express" title="Express">
   </picture>
-  <img align="left" src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.18.0/icons/nestjs/nestjs-original.svg" width="28" alt="NestJS" title="NestJS">
-  <img align="left" src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.18.0/icons/git/git-original.svg" width="28" alt="Git" title="Git">
-  <img align="left" src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.18.0/icons/python/python-original.svg" width="28" alt="Python" title="Python">
+  <picture>
+    <img align="left" src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.18.0/icons/nestjs/nestjs-original.svg" width="28" alt="NestJS" title="NestJS">
+  </picture>
+  <picture>
+    <img align="left" src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.18.0/icons/git/git-original.svg" width="28" alt="Git" title="Git">
+  </picture>
+  <picture>
+    <img align="left" src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.18.0/icons/python/python-original.svg" width="28" alt="Python" title="Python">
+  </picture>
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/icons/vercel-dark.svg">
     <img align="left" src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.18.0/icons/vercel/vercel-original.svg" width="28" alt="Vercel" title="Vercel">
   </picture>
-  <img align="left" src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.18.0/icons/cloudflare/cloudflare-original.svg" width="28" alt="Cloudflare" title="Cloudflare">
+  <picture>
+    <img align="left" src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.18.0/icons/cloudflare/cloudflare-original.svg" width="28" alt="Cloudflare" title="Cloudflare">
+  </picture>
   <br clear="left">
 </p>
