@@ -22,18 +22,18 @@ Sou desenvolvedor Full Stack com foco no ecossistema TypeScript. Gosto de transf
   <img align="left" src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.18.0/icons/tailwindcss/tailwindcss-original.svg" width="28" alt="Tailwind CSS" title="Tailwind CSS">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/icons/astro-dark.svg">
-    <img align="left" src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.18.0/icons/astro/astro-original.svg" width="28" height="28" alt="Astro" title="Astro">
+    <img align="left" src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.18.0/icons/astro/astro-original.svg" width="28" alt="Astro" title="Astro">
   </picture>
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/icons/express-dark.svg">
-    <img align="left" src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.18.0/icons/express/express-original.svg" width="28" height="28" alt="Express" title="Express">
+    <img align="left" src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.18.0/icons/express/express-original.svg" width="28" alt="Express" title="Express">
   </picture>
   <img align="left" src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.18.0/icons/nestjs/nestjs-original.svg" width="28" alt="NestJS" title="NestJS">
   <img align="left" src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.18.0/icons/git/git-original.svg" width="28" alt="Git" title="Git">
   <img align="left" src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.18.0/icons/python/python-original.svg" width="28" alt="Python" title="Python">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/icons/vercel-dark.svg">
-    <img align="left" src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.18.0/icons/vercel/vercel-original.svg" width="28" height="28" alt="Vercel" title="Vercel">
+    <img align="left" src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.18.0/icons/vercel/vercel-original.svg" width="28" alt="Vercel" title="Vercel">
   </picture>
   <img align="left" src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.18.0/icons/cloudflare/cloudflare-original.svg" width="28" alt="Cloudflare" title="Cloudflare">
   <br clear="left">
